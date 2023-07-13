@@ -6,10 +6,10 @@
 #### Install VSC Extension: 'Remote Development' from MS
 
 #### Generate SSH key-pairs:
-`ssh-keygen -t rsa -b 4096 -f %USERPROFILE%/.ssh/rpi_rsa`
+`ssh-keygen -t rsa -b 4096 -f ~/.ssh/rpi_rsa`
 
 #### Copy the public key to the server
-`scp %USERPROFILE%/.ssh/rpi_rsa pi@ip_addr:~/key.pub`
+`scp ~/.ssh/rpi_rsa pi@ip_addr:~/key.pub`
 
 #### Copy the public key in the .ssh folder
 `cat ~/key.pub >> ~/.ssh/authorized_keys`
@@ -21,7 +21,7 @@
 `rm ~/key.pub`
 
 #### Now we should be able to looking to the server using generated key
-`ssh -i %USERPROFILE%/.ssh/rpi_rsa pi@raspberrypi`
+`ssh -i ~/.ssh/rpi_rsa pi@raspberrypi`
 
 #### Open Pallete in VSC -> Remote-SSH -> \.ssh\config
 
