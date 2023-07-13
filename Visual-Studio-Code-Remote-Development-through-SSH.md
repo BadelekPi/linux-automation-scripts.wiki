@@ -17,5 +17,5 @@
 #### Change auth key to RO for safety reasons
 `chmod 600 ~/.ssh/authorized_keys`
 
-# Remove the key
+#### Remove the key
 `rm ~/key.pub`
