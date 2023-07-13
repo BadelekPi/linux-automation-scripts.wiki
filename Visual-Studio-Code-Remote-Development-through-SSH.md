@@ -1,4 +1,4 @@
-### Make sure that you have git install on your server:
+#### Make sure that you have git install on your server:
 `sudo apt install git`
 
 ### Install Visual Studio Code Insiders
