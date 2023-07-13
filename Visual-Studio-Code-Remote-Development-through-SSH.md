@@ -22,3 +22,11 @@
 
 #### Now we should be able to looking to the server using generated key
 `ssh -i %USERPROFILE%/.ssh/rpi_rsa pi@raspberrypi`
+
+#### Open Pallete in VSC -> Remote-SSH -> \.ssh\config
+
+#### Change host_name, user and place of the IdentityFile
+
+#### Open Pallete in VSC -> Remote-SSH: Connect to Host...
+
+
