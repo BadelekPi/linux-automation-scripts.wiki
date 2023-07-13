@@ -19,3 +19,6 @@
 
 #### Remove the key
 `rm ~/key.pub`
+
+#### Now we should be able to looking to the server using generated key
+`ssh -i %USERPROFILE%/.ssh/rpi_rsa pi@raspberrypi`
